@@ -9,8 +9,8 @@ import { AgentInterceptorProvider } from '@/components/AgentInterceptorProvider'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Next.js App',
-  description: 'Built with Next.js, React, and Tailwind CSS',
+  title: 'ThinWall MaxLoad Calculator',
+  description: 'Professional structural engineering calculator for thin-walled sections',
   icons: {
     icon: '/lyzr.png',
   },

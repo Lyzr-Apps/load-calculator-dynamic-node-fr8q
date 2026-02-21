@@ -1,0 +1,126 @@
+{
+  "agent_name": "Structural Analysis Agent",
+  "agent_id": "69995dee0ab3a50ca24853eb",
+  "description": "Performs thin-walled section analysis including section property calculation, stress analysis, Euler and local buckling checks, combined loading evaluation, and safety factor computation. Returns structured results with summary and detailed breakdown.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "max_allowable_load_kn": "number",
+      "governing_failure_mode": "string",
+      "overall_safety_factor": "number",
+      "safety_status": "string"
+    },
+    "section_properties": {
+      "area_mm2": "number",
+      "moment_of_inertia_x_mm4": "number",
+      "moment_of_inertia_y_mm4": "number",
+      "section_modulus_x_mm3": "number",
+      "section_modulus_y_mm3": "number",
+      "centroid_x_mm": "number",
+      "centroid_y_mm": "number",
+      "effective_width_web_mm": "number",
+      "effective_width_flange_mm": "number",
+      "radius_of_gyration_x_mm": "number",
+      "radius_of_gyration_y_mm": "number"
+    },
+    "stress_analysis": {
+      "axial_stress_mpa": "number",
+      "bending_stress_mpa": "number",
+      "shear_stress_mpa": "number",
+      "von_mises_stress_mpa": "number",
+      "axial_stress_ratio": "number",
+      "bending_stress_ratio": "number",
+      "shear_stress_ratio": "number",
+      "axial_utilization_pct": "number",
+      "bending_utilization_pct": "number",
+      "shear_utilization_pct": "number"
+    },
+    "buckling_analysis": {
+      "euler_buckling_load_kn": "number",
+      "local_buckling_stress_mpa": "number",
+      "distortional_buckling_load_kn": "number",
+      "governing_buckling_mode": "string",
+      "slenderness_ratio_x": "number",
+      "slenderness_ratio_y": "number"
+    },
+    "combined_loading": {
+      "interaction_ratio": "number",
+      "interaction_equation": "string",
+      "governing_combination": "string",
+      "axial_capacity_kn": "number",
+      "moment_capacity_knm": "number",
+      "shear_capacity_kn": "number"
+    },
+    "safety_factors": {
+      "sf_axial": "number",
+      "sf_bending": "number",
+      "sf_shear": "number",
+      "sf_buckling": "number",
+      "sf_combined": "number",
+      "sf_governing": "number",
+      "governing_check": "string",
+      "code_reference": "string"
+    }
+  },
+  "example_response": {
+    "summary": {
+      "max_allowable_load_kn": 0,
+      "governing_failure_mode": "sample string",
+      "overall_safety_factor": 0,
+      "safety_status": "sample string"
+    },
+    "section_properties": {
+      "area_mm2": 0,
+      "moment_of_inertia_x_mm4": 0,
+      "moment_of_inertia_y_mm4": 0,
+      "section_modulus_x_mm3": 0,
+      "section_modulus_y_mm3": 0,
+      "centroid_x_mm": 0,
+      "centroid_y_mm": 0,
+      "effective_width_web_mm": 0,
+      "effective_width_flange_mm": 0,
+      "radius_of_gyration_x_mm": 0,
+      "radius_of_gyration_y_mm": 0
+    },
+    "stress_analysis": {
+      "axial_stress_mpa": 0,
+      "bending_stress_mpa": 0,
+      "shear_stress_mpa": 0,
+      "von_mises_stress_mpa": 0,
+      "axial_stress_ratio": 0,
+      "bending_stress_ratio": 0,
+      "shear_stress_ratio": 0,
+      "axial_utilization_pct": 0,
+      "bending_utilization_pct": 0,
+      "shear_utilization_pct": 0
+    },
+    "buckling_analysis": {
+      "euler_buckling_load_kn": 0,
+      "local_buckling_stress_mpa": 0,
+      "distortional_buckling_load_kn": 0,
+      "governing_buckling_mode": "sample string",
+      "slenderness_ratio_x": 0,
+      "slenderness_ratio_y": 0
+    },
+    "combined_loading": {
+      "interaction_ratio": 0,
+      "interaction_equation": "sample string",
+      "governing_combination": "sample string",
+      "axial_capacity_kn": 0,
+      "moment_capacity_knm": 0,
+      "shear_capacity_kn": 0
+    },
+    "safety_factors": {
+      "sf_axial": 0,
+      "sf_bending": 0,
+      "sf_shear": 0,
+      "sf_buckling": 0,
+      "sf_combined": 0,
+      "sf_governing": 0,
+      "governing_check": "sample string",
+      "code_reference": "sample string"
+    }
+  }
+}

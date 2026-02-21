@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Section Parameters Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "structural_agent",
+      "type": "Agent",
+      "label": "Structural Analysis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "structural_agent"
+    },
+    {
+      "source": "structural_agent",
+      "target": "output_node"
+    }
+  ]
+}

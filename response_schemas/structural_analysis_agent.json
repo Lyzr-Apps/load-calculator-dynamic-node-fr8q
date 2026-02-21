@@ -1,0 +1,108 @@
+{
+  "agent_name": "Structural Analysis Agent",
+  "agent_id": "69995dee0ab3a50ca24853eb",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "StructuralAnalysisResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "summary": {
+            "type": "object",
+            "properties": {
+              "max_allowable_load_kn": { "type": "number" },
+              "governing_failure_mode": { "type": "string" },
+              "overall_safety_factor": { "type": "number" },
+              "safety_status": { "type": "string" }
+            },
+            "required": ["max_allowable_load_kn", "governing_failure_mode", "overall_safety_factor", "safety_status"],
+            "additionalProperties": false
+          },
+          "section_properties": {
+            "type": "object",
+            "properties": {
+              "area_mm2": { "type": "number" },
+              "moment_of_inertia_x_mm4": { "type": "number" },
+              "moment_of_inertia_y_mm4": { "type": "number" },
+              "section_modulus_x_mm3": { "type": "number" },
+              "section_modulus_y_mm3": { "type": "number" },
+              "centroid_x_mm": { "type": "number" },
+              "centroid_y_mm": { "type": "number" },
+              "effective_width_web_mm": { "type": "number" },
+              "effective_width_flange_mm": { "type": "number" },
+              "radius_of_gyration_x_mm": { "type": "number" },
+              "radius_of_gyration_y_mm": { "type": "number" }
+            },
+            "required": ["area_mm2", "moment_of_inertia_x_mm4", "moment_of_inertia_y_mm4", "section_modulus_x_mm3", "section_modulus_y_mm3", "centroid_x_mm", "centroid_y_mm", "effective_width_web_mm", "effective_width_flange_mm", "radius_of_gyration_x_mm", "radius_of_gyration_y_mm"],
+            "additionalProperties": false
+          },
+          "stress_analysis": {
+            "type": "object",
+            "properties": {
+              "axial_stress_mpa": { "type": "number" },
+              "bending_stress_mpa": { "type": "number" },
+              "shear_stress_mpa": { "type": "number" },
+              "von_mises_stress_mpa": { "type": "number" },
+              "axial_stress_ratio": { "type": "number" },
+              "bending_stress_ratio": { "type": "number" },
+              "shear_stress_ratio": { "type": "number" },
+              "axial_utilization_pct": { "type": "number" },
+              "bending_utilization_pct": { "type": "number" },
+              "shear_utilization_pct": { "type": "number" }
+            },
+            "required": ["axial_stress_mpa", "bending_stress_mpa", "shear_stress_mpa", "von_mises_stress_mpa", "axial_stress_ratio", "bending_stress_ratio", "shear_stress_ratio", "axial_utilization_pct", "bending_utilization_pct", "shear_utilization_pct"],
+            "additionalProperties": false
+          },
+          "buckling_analysis": {
+            "type": "object",
+            "properties": {
+              "euler_buckling_load_kn": { "type": "number" },
+              "local_buckling_stress_mpa": { "type": "number" },
+              "distortional_buckling_load_kn": { "type": "number" },
+              "governing_buckling_mode": { "type": "string" },
+              "slenderness_ratio_x": { "type": "number" },
+              "slenderness_ratio_y": { "type": "number" }
+            },
+            "required": ["euler_buckling_load_kn", "local_buckling_stress_mpa", "distortional_buckling_load_kn", "governing_buckling_mode", "slenderness_ratio_x", "slenderness_ratio_y"],
+            "additionalProperties": false
+          },
+          "combined_loading": {
+            "type": "object",
+            "properties": {
+              "interaction_ratio": { "type": "number" },
+              "interaction_equation": { "type": "string" },
+              "governing_combination": { "type": "string" },
+              "axial_capacity_kn": { "type": "number" },
+              "moment_capacity_knm": { "type": "number" },
+              "shear_capacity_kn": { "type": "number" }
+            },
+            "required": ["interaction_ratio", "interaction_equation", "governing_combination", "axial_capacity_kn", "moment_capacity_knm", "shear_capacity_kn"],
+            "additionalProperties": false
+          },
+          "safety_factors": {
+            "type": "object",
+            "properties": {
+              "sf_axial": { "type": "number" },
+              "sf_bending": { "type": "number" },
+              "sf_shear": { "type": "number" },
+              "sf_buckling": { "type": "number" },
+              "sf_combined": { "type": "number" },
+              "sf_governing": { "type": "number" },
+              "governing_check": { "type": "string" },
+              "code_reference": { "type": "string" }
+            },
+            "required": ["sf_axial", "sf_bending", "sf_shear", "sf_buckling", "sf_combined", "sf_governing", "governing_check", "code_reference"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["summary", "section_properties", "stress_analysis", "buckling_analysis", "combined_loading", "safety_factors"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "structural_analysis_agent": {
+      "agent_id": "69995dee0ab3a50ca24853eb",
+      "name": "Structural Analysis Agent",
+      "type": "single",
+      "model": "gemini-2.5-pro",
+      "provider": "Google",
+      "temperature": 0.1
+    }
+  }
+}
